@@ -1,0 +1,1412 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>遠くの台風が、日本に雨を降らせる ─ 山田ほか (2026) 解題</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Bodoni:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Public+Sans:wght@300;400;500;600;700&family=Noto+Serif+JP:wght@400;500;600;700;900&family=Noto+Sans+JP:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink-1000: #07090F;
+    --ink-900:  #0A0E1A;
+    --ink-700:  #1F2937;
+    --ink-500:  #4B5563;
+    --ink-400:  #6B7280;
+    --ink-300:  #9CA3AF;
+    --rule:     #1F2937;
+    --paper:    #F6F2E8;
+    --paper-2:  #EEE7D5;
+    --paper-3:  #E4DCC5;
+    --paper-warm:#FAF6EC;
+    --typhoon:  #1E3A8A;
+    --typhoon-2:#1D4ED8;
+    --typhoon-3:#3B82F6;
+    --sky:      #93C5FD;
+    --sky-2:    #DBEAFE;
+    --vapor:    #BFDBFE;
+    --rain:     #0C4A6E;
+    --amber:    #B45309;
+    --amber-2:  #D97706;
+    --amber-3:  #FCD34D;
+    --crimson:  #991B1B;
+    --crimson-2:#B91C1C;
+    --moss:     #14532D;
+    --serif:    "Libre Bodoni", "Noto Serif JP", Georgia, serif;
+    --jp-serif: "Noto Serif JP", "Libre Bodoni", Georgia, serif;
+    --sans:     "Public Sans", "Noto Sans JP", system-ui, -apple-system, sans-serif;
+    --jp-sans:  "Noto Sans JP", "Public Sans", system-ui, sans-serif;
+    --mono:     "JetBrains Mono", ui-monospace, monospace;
+    --maxw: 1200px;
+  }
+  *,*::before,*::after { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink-900);
+    font-family: var(--jp-sans);
+    font-feature-settings: "palt" 1;
+    line-height: 1.75;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  ::selection { background: var(--ink-900); color: var(--paper); }
+
+  /* === GRID FRAME === */
+  .frame { max-width: var(--maxw); margin: 0 auto; padding: 0 32px; }
+  @media (max-width: 720px){ .frame { padding: 0 20px; } }
+
+  /* === MASTHEAD === */
+  .masthead {
+    border-bottom: 1px solid var(--rule);
+    padding: 18px 0 14px;
+    background: var(--paper-warm);
+    position: sticky; top: 0; z-index: 50;
+    backdrop-filter: saturate(140%);
+  }
+  .masthead-row {
+    display: flex; align-items: baseline; justify-content: space-between;
+    gap: 16px; flex-wrap: wrap;
+  }
+  .nameplate {
+    font-family: var(--serif);
+    font-weight: 700;
+    font-size: 22px;
+    letter-spacing: 0.02em;
+    font-style: italic;
+  }
+  .nameplate small {
+    font-family: var(--jp-serif);
+    font-style: normal;
+    font-weight: 500;
+    font-size: 12px;
+    letter-spacing: 0.18em;
+    margin-left: 10px;
+    color: var(--ink-500);
+  }
+  .meta-pills {
+    display: flex; gap: 14px; font-family: var(--mono); font-size: 11px;
+    color: var(--ink-500); letter-spacing: 0.08em; text-transform: uppercase;
+  }
+  .meta-pills span { display: inline-flex; align-items: center; gap: 6px; }
+  .meta-pills .dot { width:6px; height:6px; border-radius:50%; background: var(--crimson-2); display:inline-block; }
+
+  /* === CELEBRATION BANNER === */
+  .celebration {
+    background: var(--ink-1000);
+    color: var(--paper);
+    padding: 64px 0 72px;
+    border-bottom: 1px solid var(--rule);
+    position: relative;
+    overflow: hidden;
+  }
+  .celebration::before {
+    content: "";
+    position: absolute; inset: 0;
+    background:
+      radial-gradient(ellipse at 18% 30%, rgba(252,211,77,0.12) 0%, transparent 50%),
+      radial-gradient(ellipse at 85% 70%, rgba(59,130,246,0.10) 0%, transparent 50%);
+    pointer-events: none;
+  }
+  .celebration .frame { position: relative; z-index: 1; }
+  .celebration .ribbon-eyebrow {
+    display: inline-flex; align-items: center; gap: 14px;
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: 0.32em;
+    text-transform: uppercase;
+    color: var(--amber-3);
+    margin-bottom: 28px;
+  }
+  .celebration .ribbon-eyebrow::before,
+  .celebration .ribbon-eyebrow::after {
+    content: ""; width: 32px; height: 1px;
+    background: var(--amber-3); opacity: 0.6;
+  }
+  .celebration .congrats-en {
+    font-family: var(--serif);
+    font-style: italic;
+    font-weight: 500;
+    font-size: clamp(48px, 9vw, 132px);
+    line-height: 0.95;
+    letter-spacing: -0.015em;
+    color: var(--amber-3);
+    margin: 0 0 18px;
+  }
+  .celebration .congrats-jp {
+    font-family: var(--jp-serif);
+    font-weight: 800;
+    font-size: clamp(28px, 4vw, 48px);
+    line-height: 1.35;
+    letter-spacing: 0.005em;
+    margin: 0 0 28px;
+    color: var(--paper);
+  }
+  .celebration .congrats-jp .name {
+    color: var(--amber-3);
+    border-bottom: 4px solid var(--amber-3);
+    padding-bottom: 4px;
+    margin: 0 4px;
+  }
+  .celebration .congrats-sub {
+    font-family: var(--jp-serif);
+    font-size: clamp(15px, 1.6vw, 18px);
+    color: var(--paper-3);
+    line-height: 1.9;
+    max-width: 56ch;
+    margin: 0 0 28px;
+  }
+  .celebration .congrats-sign {
+    display: flex; align-items: center; gap: 28px;
+    margin-top: 40px;
+    padding-top: 32px;
+    border-top: 1px solid rgba(252,211,77,0.4);
+    flex-wrap: wrap;
+  }
+  .celebration .congrats-sign .from {
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: 0.32em;
+    text-transform: uppercase;
+    color: var(--amber-3);
+    margin-bottom: 6px;
+  }
+  .celebration .congrats-sign .from-title {
+    font-family: var(--jp-serif);
+    font-weight: 800;
+    font-size: clamp(20px, 2.4vw, 26px);
+    color: var(--amber-3);
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+    text-shadow: 0 0 32px rgba(252,211,77,0.4);
+  }
+  .celebration .congrats-sign .from-who {
+    font-family: var(--jp-serif);
+    font-weight: 900;
+    font-size: clamp(34px, 4.6vw, 56px);
+    line-height: 1.1;
+    color: var(--paper);
+    letter-spacing: 0.02em;
+    margin: 0;
+  }
+  .celebration .congrats-sign .from-who em {
+    font-family: var(--serif);
+    font-style: italic;
+    font-weight: 600;
+    color: var(--amber-3);
+    font-size: 0.85em;
+    margin-left: 8px;
+    letter-spacing: 0.01em;
+  }
+  .celebration .seal {
+    width: 120px; height: 120px;
+    flex-shrink: 0;
+    transform: rotate(-8deg);
+  }
+  @media (max-width: 720px) {
+    .celebration .seal { width: 88px; height: 88px; }
+  }
+  .celebration .star {
+    position: absolute;
+    fill: var(--amber-3);
+    opacity: 0.5;
+  }
+  .celebration .s1 { top: 60px; right: 18%; width: 28px; height: 28px; }
+  .celebration .s2 { top: 140px; right: 8%; width: 18px; height: 18px; opacity: 0.35; }
+  .celebration .s3 { bottom: 80px; left: 12%; width: 14px; height: 14px; opacity: 0.4; }
+  .celebration .s4 { top: 220px; right: 28%; width: 10px; height: 10px; opacity: 0.5; }
+
+  /* === COVER === */
+  .cover {
+    padding: 84px 0 64px;
+    border-bottom: 1px solid var(--rule);
+    position: relative; overflow: hidden;
+  }
+  .cover-grid {
+    display: grid;
+    grid-template-columns: 12fr;
+    gap: 28px;
+  }
+  .eyebrow {
+    font-family: var(--mono);
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.32em;
+    color: var(--ink-500);
+    display: flex; align-items: center; gap: 14px;
+  }
+  .eyebrow::before, .eyebrow::after { content:""; flex:1; height:1px; background: var(--rule); opacity: .35; }
+  .eyebrow.left::before { display: none; }
+  .eyebrow.left { justify-content: flex-start; }
+  .eyebrow.left::after { max-width: 280px; }
+
+  h1.cover-title {
+    font-family: var(--jp-serif);
+    font-weight: 900;
+    font-size: clamp(40px, 7.4vw, 96px);
+    line-height: 1.02;
+    letter-spacing: -0.01em;
+    margin: 22px 0 14px;
+  }
+  h1.cover-title em {
+    font-family: var(--serif);
+    font-style: italic;
+    font-weight: 600;
+    color: var(--typhoon);
+  }
+  .deck {
+    font-family: var(--jp-serif);
+    font-size: clamp(16px, 1.8vw, 21px);
+    color: var(--ink-700);
+    max-width: 60ch;
+    line-height: 1.85;
+    margin-top: 20px;
+  }
+  .cover-meta {
+    margin-top: 56px;
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    gap: 24px;
+    border-top: 1px solid var(--rule);
+    padding-top: 22px;
+  }
+  .cover-meta dt {
+    grid-column: span 2;
+    font-family: var(--mono);
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 0.22em;
+    color: var(--ink-400);
+    padding-top: 4px;
+  }
+  .cover-meta dd {
+    grid-column: span 4;
+    margin: 0;
+    font-family: var(--jp-serif);
+    font-size: 14px;
+    color: var(--ink-900);
+    line-height: 1.55;
+  }
+  @media (max-width: 720px){
+    .cover-meta dt { grid-column: span 4; }
+    .cover-meta dd { grid-column: span 8; }
+  }
+
+  /* Cover decorative SVG */
+  .cover-art {
+    position: absolute; right: -120px; top: 80px;
+    width: 540px; height: 540px;
+    opacity: 0.18;
+    pointer-events: none;
+  }
+  @media (max-width: 900px){ .cover-art { width: 320px; height: 320px; right: -80px; opacity: .12; } }
+
+  /* === FROM EDITOR === */
+  .editor-note {
+    background: var(--paper-2);
+    border-top: 1px solid var(--rule);
+    border-bottom: 1px solid var(--rule);
+    padding: 56px 0;
+  }
+  .editor-grid { display: grid; grid-template-columns: 4fr 8fr; gap: 36px; align-items: start;}
+  @media (max-width: 720px){ .editor-grid { grid-template-columns: 1fr; gap: 16px;}}
+  .editor-grid h2 {
+    font-family: var(--serif);
+    font-style: italic;
+    font-weight: 500;
+    font-size: 28px;
+    margin: 0;
+    color: var(--ink-900);
+  }
+  .editor-grid h2 small {
+    display: block;
+    font-family: var(--mono);
+    font-style: normal;
+    font-size: 11px;
+    letter-spacing: 0.22em;
+    color: var(--ink-400);
+    margin-top: 8px;
+    text-transform: uppercase;
+  }
+  .editor-grid p {
+    font-family: var(--jp-serif);
+    font-size: 16px;
+    line-height: 2;
+    margin: 0 0 12px;
+    color: var(--ink-700);
+  }
+  .editor-grid p:first-of-type::first-letter {
+    font-family: var(--serif);
+    font-size: 4.6em;
+    line-height: 0.85;
+    float: left;
+    padding: 6px 10px 0 0;
+    color: var(--typhoon);
+    font-weight: 700;
+  }
+
+  /* === SECTION === */
+  section.chapter {
+    padding: 88px 0;
+    border-bottom: 1px solid var(--rule);
+  }
+  section.chapter.tight { padding: 56px 0; }
+  .chap-num {
+    font-family: var(--serif);
+    font-style: italic;
+    font-weight: 500;
+    font-size: 14px;
+    color: var(--crimson-2);
+    letter-spacing: 0.1em;
+  }
+  h2.chap-title {
+    font-family: var(--jp-serif);
+    font-weight: 800;
+    font-size: clamp(28px, 4vw, 44px);
+    line-height: 1.2;
+    margin: 8px 0 18px;
+    letter-spacing: -0.005em;
+  }
+  h2.chap-title em {
+    font-family: var(--serif);
+    font-style: italic;
+    color: var(--typhoon);
+    font-weight: 600;
+  }
+  .chap-lede {
+    font-family: var(--jp-serif);
+    font-size: 18px;
+    line-height: 1.95;
+    color: var(--ink-700);
+    max-width: 64ch;
+  }
+  .chap-head { display: grid; grid-template-columns: 12fr; gap: 20px; margin-bottom: 36px; }
+
+  p.body { font-family: var(--jp-serif); font-size: 16px; line-height: 2; color: var(--ink-900); max-width: 68ch; margin: 0 0 18px; }
+  p.body strong { background: linear-gradient(180deg, transparent 60%, var(--amber-3) 60%); padding: 0 2px;}
+
+  /* === KEY FINDINGS === */
+  .findings {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0;
+    border: 1px solid var(--rule);
+    background: var(--paper-warm);
+  }
+  @media (max-width: 900px){ .findings { grid-template-columns: 1fr; } }
+  .finding {
+    padding: 36px 28px;
+    border-right: 1px solid var(--rule);
+    position: relative;
+  }
+  .finding:last-child { border-right: none; }
+  @media (max-width: 900px){
+    .finding { border-right: none; border-bottom: 1px solid var(--rule); }
+    .finding:last-child { border-bottom: none; }
+  }
+  .finding .num {
+    font-family: var(--serif);
+    font-style: italic;
+    font-size: 14px;
+    color: var(--crimson-2);
+    letter-spacing: 0.05em;
+  }
+  .finding .figure {
+    font-family: var(--serif);
+    font-weight: 600;
+    font-size: clamp(56px, 6vw, 84px);
+    line-height: 1;
+    margin: 12px 0 6px;
+    color: var(--ink-900);
+    letter-spacing: -0.02em;
+  }
+  .finding .figure sub {
+    font-family: var(--jp-serif);
+    font-size: 18px;
+    font-weight: 500;
+    vertical-align: baseline;
+    margin-left: 4px;
+    color: var(--ink-500);
+  }
+  .finding .label {
+    font-family: var(--jp-sans);
+    font-weight: 600;
+    font-size: 13px;
+    letter-spacing: 0.04em;
+    color: var(--ink-700);
+    margin-top: 6px;
+    line-height: 1.6;
+  }
+  .finding .desc {
+    font-family: var(--jp-serif);
+    font-size: 13px;
+    color: var(--ink-500);
+    margin-top: 10px;
+    line-height: 1.7;
+  }
+
+  /* === STAT TABLE (Table 1 reimagined) === */
+  .stat-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-family: var(--jp-sans);
+    font-size: 14px;
+    margin: 24px 0;
+  }
+  .stat-table thead th {
+    font-family: var(--mono);
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 0.14em;
+    text-align: right;
+    padding: 14px 14px;
+    color: var(--ink-400);
+    border-bottom: 1px solid var(--rule);
+    background: transparent;
+  }
+  .stat-table thead th:first-child { text-align: left; }
+  .stat-table tbody td {
+    padding: 14px 14px;
+    text-align: right;
+    border-bottom: 1px dashed var(--paper-3);
+    font-variant-numeric: tabular-nums;
+  }
+  .stat-table tbody td:first-child {
+    text-align: left;
+    font-family: var(--jp-serif);
+    font-weight: 500;
+    color: var(--ink-700);
+  }
+  .stat-table tbody tr.highlight td {
+    background: rgba(217, 119, 6, 0.08);
+    color: var(--ink-1000);
+    font-weight: 600;
+  }
+  .stat-table tbody tr.highlight td:first-child::before {
+    content:"▸"; color: var(--crimson-2); margin-right: 8px; font-weight: 700;
+  }
+
+  /* === MONTH CARDS === */
+  .month-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    margin-top: 28px;
+  }
+  @media (max-width: 900px){ .month-grid { grid-template-columns: 1fr; } }
+  .month-card {
+    border: 1px solid var(--rule);
+    background: var(--paper-warm);
+    padding: 28px 24px;
+    display: flex; flex-direction: column;
+    position: relative;
+    overflow: hidden;
+  }
+  .month-card .badge {
+    font-family: var(--serif);
+    font-style: italic;
+    font-size: 80px;
+    line-height: 0.85;
+    color: var(--typhoon);
+    margin: 0 0 4px;
+    font-weight: 600;
+  }
+  .month-card .badge sup { font-size: 24px; vertical-align: top; margin-left: 4px; color: var(--ink-500); font-style: normal; font-weight: 500; }
+  .month-card .month-jp {
+    font-family: var(--jp-serif);
+    font-weight: 700;
+    font-size: 20px;
+    margin: 6px 0 16px;
+  }
+  .month-card .focus {
+    font-family: var(--jp-sans);
+    font-weight: 600;
+    font-size: 12px;
+    letter-spacing: 0.06em;
+    color: var(--crimson-2);
+    margin-bottom: 8px;
+  }
+  .month-card p {
+    font-family: var(--jp-serif);
+    font-size: 14px;
+    line-height: 1.85;
+    color: var(--ink-700);
+    margin: 0 0 14px;
+  }
+  .month-card .stat-row {
+    margin-top: auto;
+    padding-top: 18px;
+    border-top: 1px dashed var(--paper-3);
+    display: grid; grid-template-columns: 1fr 1fr; gap: 12px;
+  }
+  .month-card .stat-row .stat .v {
+    font-family: var(--serif); font-weight: 600; font-size: 28px;
+    color: var(--ink-1000); line-height: 1;
+  }
+  .month-card .stat-row .stat .v sub {
+    font-family: var(--jp-sans); font-size: 12px; font-weight: 500;
+    margin-left: 3px; color: var(--ink-500); vertical-align: baseline;
+  }
+  .month-card .stat-row .stat .k {
+    font-family: var(--jp-sans); font-size: 11px; color: var(--ink-500);
+    margin-top: 4px; letter-spacing: 0.04em;
+  }
+  .month-card.featured { background: var(--ink-900); color: var(--paper); border-color: var(--ink-900); }
+  .month-card.featured .badge { color: var(--amber-3); }
+  .month-card.featured .month-jp { color: var(--paper); }
+  .month-card.featured p { color: var(--paper-3); }
+  .month-card.featured .focus { color: var(--amber-3); }
+  .month-card.featured .stat-row { border-top-color: rgba(255,255,255,0.18); }
+  .month-card.featured .stat-row .stat .v { color: var(--paper); }
+  .month-card.featured .stat-row .stat .k { color: var(--ink-300); }
+  .month-card .pin {
+    position: absolute; top: 16px; right: 16px;
+    font-family: var(--mono); font-size: 10px;
+    letter-spacing: 0.12em; color: var(--ink-400);
+    text-transform: uppercase;
+  }
+  .month-card.featured .pin { color: var(--amber-3); }
+
+  /* === MECHANISM DIAGRAM === */
+  .mechanism {
+    background: var(--paper-warm);
+    border: 1px solid var(--rule);
+    padding: 36px 32px;
+    display: grid;
+    grid-template-columns: 5fr 7fr;
+    gap: 36px;
+    align-items: center;
+    margin-top: 28px;
+  }
+  @media (max-width: 900px){ .mechanism { grid-template-columns: 1fr; } }
+  .mechanism h3 {
+    font-family: var(--jp-serif);
+    font-weight: 800; font-size: 22px;
+    margin: 0 0 14px;
+  }
+  .mech-list { list-style: none; padding: 0; margin: 0; counter-reset: mech; }
+  .mech-list li {
+    position: relative;
+    padding: 0 0 18px 44px;
+    counter-increment: mech;
+    font-family: var(--jp-serif);
+    font-size: 14.5px; line-height: 1.85;
+    color: var(--ink-700);
+  }
+  .mech-list li::before {
+    content: counter(mech, decimal-leading-zero);
+    position: absolute; left: 0; top: 2px;
+    font-family: var(--serif); font-style: italic;
+    font-size: 22px; font-weight: 600;
+    color: var(--crimson-2);
+  }
+  .mech-list li b {
+    font-family: var(--jp-sans); font-weight: 700;
+    color: var(--ink-1000);
+  }
+
+  /* === QUOTE / PULLQUOTE === */
+  .pull {
+    border-top: 2px solid var(--ink-900);
+    border-bottom: 2px solid var(--ink-900);
+    padding: 36px 0;
+    margin: 48px 0;
+    text-align: center;
+    max-width: 64ch;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .pull q {
+    font-family: var(--jp-serif);
+    font-weight: 700;
+    font-size: clamp(22px, 3vw, 32px);
+    line-height: 1.5;
+    quotes: "「" "」";
+    color: var(--ink-1000);
+  }
+  .pull q::before { color: var(--crimson-2); }
+  .pull q::after { color: var(--crimson-2); }
+  .pull cite {
+    display: block; margin-top: 18px;
+    font-family: var(--mono); font-size: 11px;
+    letter-spacing: 0.18em; text-transform: uppercase;
+    color: var(--ink-500); font-style: normal;
+  }
+
+  /* === CALLOUT === */
+  .callout {
+    border-left: 4px solid var(--crimson-2);
+    background: var(--paper-warm);
+    padding: 22px 26px;
+    margin: 28px 0;
+  }
+  .callout .tag {
+    font-family: var(--mono); font-size: 10px;
+    letter-spacing: 0.2em; text-transform: uppercase;
+    color: var(--crimson-2); font-weight: 700;
+    margin-bottom: 8px;
+  }
+  .callout p {
+    font-family: var(--jp-serif); font-size: 15px;
+    line-height: 1.85; margin: 0; color: var(--ink-700);
+  }
+
+  /* === BIO CARD === */
+  .bios {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 0;
+    border: 1px solid var(--rule); margin-top: 28px;
+  }
+  @media (max-width: 900px){ .bios { grid-template-columns: 1fr; } }
+  .bio { padding: 30px 26px; border-right: 1px solid var(--rule); position: relative; }
+  .bio:last-child { border-right: none; }
+  @media (max-width: 900px){
+    .bio { border-right: none; border-bottom: 1px solid var(--rule); }
+    .bio:last-child { border-bottom: none; }
+  }
+  .bio.featured { background: var(--ink-900); color: var(--paper); border-color: var(--ink-900); }
+  .bio .role {
+    font-family: var(--mono); font-size: 10px;
+    letter-spacing: 0.2em; text-transform: uppercase;
+    color: var(--ink-400);
+  }
+  .bio.featured .role { color: var(--amber-3); }
+  .bio .name {
+    font-family: var(--jp-serif); font-weight: 800;
+    font-size: 26px; margin: 8px 0 4px;
+    line-height: 1.2;
+  }
+  .bio .name-en {
+    font-family: var(--serif); font-style: italic;
+    font-size: 14px; color: var(--ink-500); margin-bottom: 14px;
+  }
+  .bio.featured .name-en { color: var(--paper-3); }
+  .bio .affil {
+    font-family: var(--jp-sans); font-size: 13px;
+    color: var(--ink-700); line-height: 1.7;
+  }
+  .bio.featured .affil { color: var(--paper-3); }
+  .bio .ribbon {
+    position: absolute; top: 0; right: 0;
+    background: var(--crimson-2); color: var(--paper);
+    font-family: var(--mono); font-size: 9px;
+    letter-spacing: 0.18em; text-transform: uppercase;
+    padding: 4px 10px; font-weight: 700;
+  }
+
+  /* === PUBLISH BAND === */
+  .publish-band {
+    background: var(--ink-900);
+    color: var(--paper);
+    padding: 56px 0;
+    border-bottom: 1px solid var(--rule);
+  }
+  .publish-band .frame { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+  @media (max-width: 720px){ .publish-band .frame { grid-template-columns: repeat(2, 1fr); } }
+  .pb-cell .k {
+    font-family: var(--mono); font-size: 10px;
+    letter-spacing: 0.2em; text-transform: uppercase;
+    color: var(--ink-300);
+  }
+  .pb-cell .v {
+    font-family: var(--serif); font-weight: 500; font-size: 22px;
+    margin-top: 8px; line-height: 1.4;
+  }
+  .pb-cell.cta .v { color: var(--amber-3); }
+
+  /* === FOOTER === */
+  footer.colophon {
+    padding: 64px 0 40px;
+    background: var(--paper-2);
+  }
+  .colophon-grid { display: grid; grid-template-columns: 6fr 6fr; gap: 36px;}
+  @media (max-width: 720px){ .colophon-grid { grid-template-columns: 1fr;}}
+  .colophon h4 {
+    font-family: var(--mono); font-size: 11px;
+    letter-spacing: 0.2em; text-transform: uppercase;
+    color: var(--ink-500); margin: 0 0 16px;
+    border-top: 1px solid var(--rule); padding-top: 16px;
+  }
+  .citation {
+    font-family: var(--jp-serif); font-size: 14px;
+    line-height: 1.8; color: var(--ink-700);
+  }
+  .citation .title { font-weight: 700; color: var(--ink-1000); }
+  .citation .journal { font-style: italic; }
+  .imprint {
+    font-family: var(--jp-sans); font-size: 12px;
+    color: var(--ink-500); line-height: 1.8;
+  }
+  .imprint p { margin: 0 0 8px; }
+  .signoff {
+    font-family: var(--serif); font-style: italic;
+    font-size: 24px; color: var(--ink-1000);
+    margin-top: 32px; line-height: 1.4;
+    border-top: 1px solid var(--rule); padding-top: 24px;
+  }
+  .signoff small {
+    display: block; font-family: var(--mono); font-style: normal;
+    font-size: 10px; letter-spacing: 0.2em; text-transform: uppercase;
+    color: var(--ink-400); margin-top: 12px;
+  }
+
+  /* === SVG SCENE === */
+  .scene-wrap {
+    border: 1px solid var(--rule);
+    background: linear-gradient(180deg, var(--paper-warm), var(--paper-2));
+    padding: 0;
+    margin-top: 28px;
+    overflow: hidden;
+  }
+  .scene-wrap .caption {
+    border-top: 1px solid var(--rule);
+    padding: 16px 22px;
+    background: var(--paper-warm);
+    font-family: var(--jp-sans); font-size: 12px; color: var(--ink-500);
+    line-height: 1.7;
+    display: flex; gap: 14px; align-items: flex-start;
+  }
+  .scene-wrap .caption b {
+    font-family: var(--mono); font-size: 10px;
+    letter-spacing: 0.18em; text-transform: uppercase;
+    color: var(--crimson-2); flex-shrink: 0;
+    padding-top: 1px;
+  }
+
+  /* small dec */
+  .rule-thin { height: 1px; background: var(--rule); margin: 12px 0; opacity: .25; }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .typhoon-spin { animation: spin 36s linear infinite; transform-origin: center; }
+    @keyframes spin { to { transform: rotate(-360deg); } }
+  }
+
+  /* === PRINT / PDF === */
+  @media print {
+    @page { size: A4; margin: 14mm; }
+    html, body { background: var(--paper) !important; }
+    body { font-size: 11pt; }
+    *, *::before, *::after {
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
+      animation: none !important;
+    }
+    .masthead { position: static !important; }
+    .cover-art { display: none; }
+    section.chapter, .celebration, .editor-note, .publish-band, footer.colophon {
+      page-break-inside: avoid;
+    }
+    h2.chap-title, h1.cover-title, .congrats-en, .congrats-jp {
+      page-break-after: avoid;
+    }
+    .findings, .month-grid, .bios { page-break-inside: avoid; }
+    .scene-wrap { page-break-inside: avoid; }
+    .meta-pills { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ==========================================================
+     MASTHEAD
+=========================================================== -->
+<header class="masthead">
+  <div class="frame masthead-row">
+    <div class="nameplate">Tenki Review<small>気象学誌レビュー</small></div>
+    <div class="meta-pills">
+      <span><i class="dot"></i>VOL.073 / NO.04 / 2026</span>
+      <span>10 PAGES</span>
+      <span>JMSJ・天気</span>
+    </div>
+  </div>
+</header>
+
+<!-- ==========================================================
+     CELEBRATION BANNER
+=========================================================== -->
+<section class="celebration">
+  <svg class="star s1" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0 L14 9 L24 11 L14 13 L12 24 L10 13 L0 11 L10 9 Z"/></svg>
+  <svg class="star s2" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0 L14 9 L24 11 L14 13 L12 24 L10 13 L0 11 L10 9 Z"/></svg>
+  <svg class="star s3" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0 L14 9 L24 11 L14 13 L12 24 L10 13 L0 11 L10 9 Z"/></svg>
+  <svg class="star s4" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0 L14 9 L24 11 L14 13 L12 24 L10 13 L0 11 L10 9 Z"/></svg>
+
+  <div class="frame">
+    <div class="ribbon-eyebrow">Special Issue ─ A Family Note</div>
+
+    <div class="congrats-en">Congratulations,<br>Yusuke.</div>
+
+    <div class="congrats-jp">
+      侑奨くん、<br>
+      <span class="name">論文掲載</span>おめでとう。
+    </div>
+
+    <p class="congrats-sub">
+      『天気』2026年4月号への第一著者掲載、本当におめでとう。査読を通って、ようやく世に出た仕事 ─ 39年分のデータを地道に積み上げ、誰も注目していなかった「遠くの台風」の影響を、月別の地図のうえに描き出した一本。家族みんなで、この号外を読んでお祝いします。
+    </p>
+
+    <div class="congrats-sign">
+      <svg class="seal" viewBox="0 0 120 120" aria-hidden="true">
+        <defs>
+          <path id="sealCircle" d="M 60,60 m -46,0 a 46,46 0 1,1 92,0 a 46,46 0 1,1 -92,0"/>
+        </defs>
+        <circle cx="60" cy="60" r="54" fill="none" stroke="#B91C1C" stroke-width="2.5"/>
+        <circle cx="60" cy="60" r="48" fill="none" stroke="#B91C1C" stroke-width="1"/>
+        <circle cx="60" cy="60" r="22" fill="#B91C1C" opacity="0.9"/>
+        <text font-family="Noto Serif JP, serif" font-size="13" font-weight="900" fill="#FAF6EC" text-anchor="middle" x="60" y="56">天才</text>
+        <text font-family="Noto Serif JP, serif" font-size="13" font-weight="900" fill="#FAF6EC" text-anchor="middle" x="60" y="71">兄貴</text>
+        <text font-family="Noto Serif JP, serif" font-size="9" font-weight="700" fill="#B91C1C" letter-spacing="2">
+          <textPath href="#sealCircle" startOffset="2%">山田博也・直筆認可・APPROVED</textPath>
+        </text>
+      </svg>
+
+      <div class="from-block">
+        <div class="from">With Love, From</div>
+        <div class="from-title">天才兄貴</div>
+        <div class="from-who">山田 博也 <em>より</em></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==========================================================
+     COVER
+=========================================================== -->
+<section class="cover">
+  <!-- Decorative typhoon swirl -->
+  <svg class="cover-art typhoon-spin" viewBox="0 0 200 200" aria-hidden="true">
+    <defs>
+      <radialGradient id="eye" cx="50%" cy="50%" r="50%">
+        <stop offset="0%" stop-color="#0A0E1A" stop-opacity=".0"/>
+        <stop offset="60%" stop-color="#0A0E1A" stop-opacity=".0"/>
+        <stop offset="100%" stop-color="#0A0E1A" stop-opacity=".0"/>
+      </radialGradient>
+    </defs>
+    <g fill="none" stroke="#0A0E1A" stroke-width="0.8">
+      <path d="M100,100 m-2,0 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0"/>
+      <path d="M100 100 C 90 70, 60 60, 40 80 C 30 92, 38 105, 52 102" stroke-width="1.2"/>
+      <path d="M100 100 C 110 130, 140 140, 160 120 C 170 108, 162 95, 148 98" stroke-width="1.2"/>
+      <path d="M100 100 C 80 92, 55 100, 50 120 C 47 140, 65 150, 80 142" stroke-width="0.9"/>
+      <path d="M100 100 C 120 108, 145 100, 150 80 C 153 60, 135 50, 120 58" stroke-width="0.9"/>
+      <path d="M100 100 C 88 80, 64 78, 56 96 C 50 115, 70 124, 84 116" stroke-width="0.6"/>
+      <path d="M100 100 C 112 120, 136 122, 144 104 C 150 85, 130 76, 116 84" stroke-width="0.6"/>
+      <circle cx="100" cy="100" r="92" stroke-dasharray="1 6"/>
+      <circle cx="100" cy="100" r="76" stroke-dasharray="1 5"/>
+      <circle cx="100" cy="100" r="58" stroke-dasharray="1 4"/>
+    </g>
+  </svg>
+
+  <div class="frame cover-grid">
+    <div class="eyebrow left">Issue No.001 ─ A reading of Yamada et al., 2026</div>
+
+    <h1 class="cover-title">
+      遠くの台風が、<br>
+      日本に <em>雨</em> を降らせる
+    </h1>
+
+    <p class="deck">
+      日本列島から1,500キロ離れた南シナ海。そこを西進していく台風は、いつのまにか日本の頭上に大量の水蒸気を運び込み、新潟・山形・秋田に「強い降水」として降り落ちる ─ 39年分の観測データが描き出した、知られざる遠隔影響のメカニズムを読み解く。
+    </p>
+
+    <dl class="cover-meta">
+      <dt>Original Paper</dt>
+      <dd>夏季に南シナ海を西進する台風による日本上空への水蒸気輸送と降水</dd>
+
+      <dt>Authors</dt>
+      <dd><strong>山田 侑奨</strong>・山田 将喜・釜江 陽一</dd>
+
+      <dt>Published in</dt>
+      <dd><em>天気</em> 73巻 4号 (2026年4月) ─ 日本気象学会</dd>
+
+      <dt>Reviewed</dt>
+      <dd>2026年4月 ─ Tenki Review 編集部</dd>
+    </dl>
+  </div>
+</section>
+
+<!-- ==========================================================
+     EDITOR'S NOTE
+=========================================================== -->
+<section class="editor-note">
+  <div class="frame editor-grid">
+    <div>
+      <h2>From the Editor<small>編集者より</small></h2>
+    </div>
+    <div>
+      <p>台風はテレビの画面のなかでぐるぐると渦を巻き、日本列島へ向かって北上してくる ─ 私たちが台風と聞いて思い浮かべる映像は、たいていそのようなものだ。けれど本論文が捉えたのは、まったく別の風景である。台風は <strong>日本にやってこない</strong>。それでも、雨は降る。</p>
+      <p>南シナ海を西へ西へと進む台風が、日本のはるか上空に水蒸気の橋を架ける。橋の終点に居合わせた地域が、その夏の豪雨を引き受ける。著者らは1977年から2015年までの39年間、毎年6〜8月に何が起きていたかを丁寧に積み上げ、地図のうえに季節の進行を描いた。本誌では、その地図を一枚ずつめくりながら、論文の核心に迫る。</p>
+    </div>
+  </div>
+</section>
+
+<!-- ==========================================================
+     AUTHORS
+=========================================================== -->
+<section class="chapter tight">
+  <div class="frame">
+    <div class="chap-head">
+      <span class="chap-num">— Authors</span>
+      <h2 class="chap-title">この論文を書いた、<em>三人</em> の研究者</h2>
+    </div>
+
+    <div class="bios">
+      <article class="bio featured">
+        <span class="ribbon">弟</span>
+        <div class="role">First Author</div>
+        <div class="name">山田 侑奨</div>
+        <div class="name-en">Yusuke Yamada</div>
+        <div class="affil">筑波大学 理工情報生命学術院<br>生命地球科学研究群</div>
+      </article>
+
+      <article class="bio">
+        <div class="role">Second Author</div>
+        <div class="name">山田 将喜</div>
+        <div class="name-en">Masaki Yamada</div>
+        <div class="affil">一般財団法人 日本気象協会<br>(JWA)</div>
+      </article>
+
+      <article class="bio">
+        <div class="role">Corresponding Author</div>
+        <div class="name">釜江 陽一</div>
+        <div class="name-en">Youichi Kamae</div>
+        <div class="affil">筑波大学 生命環境系<br>気候研究グループ</div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ==========================================================
+     KEY FINDINGS
+=========================================================== -->
+<section class="chapter">
+  <div class="frame">
+    <div class="chap-head">
+      <span class="chap-num">— Chapter I  ・  Three Findings</span>
+      <h2 class="chap-title">3つの発見、ひとつの <em>仮説</em></h2>
+      <p class="chap-lede">本論文が39年間のデータから引き出した、もっとも力強い数字を3つ並べる。これだけで、論文の輪郭は驚くほど明確に見えてくる。</p>
+    </div>
+
+    <div class="findings">
+      <article class="finding">
+        <div class="num">N° 01</div>
+        <div class="figure">68.9<sub>%</sub></div>
+        <div class="label">7月、南シナ海を西進する台風の<br>日数のうち、日本へ水蒸気を<br>運んだ日が占める割合</div>
+        <div class="desc">132日中の91日。台風が西進する季節は、日本の梅雨前線が「外から」湿らされている、と読み替えられる。</div>
+      </article>
+
+      <article class="finding">
+        <div class="num">N° 02</div>
+        <div class="figure">~20<sub>%</sub></div>
+        <div class="label">新潟県・山形県の一部地域で<br>観測される強い降水のうち、<br>西進台風の日が占める割合</div>
+        <div class="desc">5回に1回。日本海側の特定地域では、はるか南の海を進む台風こそが「強い雨」の主たる送り主だった。</div>
+      </article>
+
+      <article class="finding">
+        <div class="num">N° 03</div>
+        <div class="figure">39<sub>年</sub></div>
+        <div class="label">1977〜2015年の<br>高解像度日降水データを<br>毎月集計</div>
+        <div class="desc">JRA-55再解析、APHRO_JP、RSMC Tokyoベストトラック ─ 三種の観測アーカイブを月別に重ね合わせた。</div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ==========================================================
+     CHAPTER II  / WHAT IS A WESTWARD TYPHOON?
+=========================================================== -->
+<section class="chapter">
+  <div class="frame">
+    <div class="chap-head">
+      <span class="chap-num">— Chapter II  ・  Setting the Scene</span>
+      <h2 class="chap-title">「西進台風」とは、<br>そもそも <em>何者</em> なのか</h2>
+      <p class="chap-lede">日本に上陸する台風を「転向台風」と呼ぶ。本論文が注目するのはその逆 ─ 北上せず、東南アジアへ向けて西へ消えていく台風たちである。</p>
+    </div>
+
+    <p class="body">北西太平洋で発生した台風は、おおまかに2つの運命をたどる。ひとつは <strong>転向</strong> して日本や朝鮮半島へ北上する道。もうひとつは、転向せず西進し、海上で消滅するか、東南アジア・中国南東部へ抜けていく道である。本論文は後者、とりわけ <strong>南シナ海を西進する台風</strong> に焦点を当てた。</p>
+
+    <p class="body">著者らは抽出条件として、120°E と 115°E の両方の経線を、北緯10〜30度の範囲で西へ通過した台風を「西進台風」と定義する。さらに、西進日のうち日本上空に IVT(鉛直積算水蒸気輸送量)偏差 ≥ 140 kg m⁻¹ s⁻¹ が観測された日を「水蒸気輸送日」とした。閾値の根拠は、Kamae et al. (2017a) による広域大雨を捉える大気の川診断手法から借りている。</p>
+
+    <!-- SVG SCENE: WEST PACIFIC MAP -->
+    <div class="scene-wrap">
+      <svg viewBox="0 0 1100 480" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="南シナ海を西進する台風と日本への水蒸気輸送の模式図" style="display:block;width:100%;height:auto;">
+        <defs>
+          <linearGradient id="seaGrad" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#EEE7D5"/>
+            <stop offset="100%" stop-color="#E4DCC5"/>
+          </linearGradient>
+          <linearGradient id="vaporFlow" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0%" stop-color="#1E3A8A" stop-opacity="0.0"/>
+            <stop offset="30%" stop-color="#1E3A8A" stop-opacity="0.65"/>
+            <stop offset="100%" stop-color="#1D4ED8" stop-opacity="0.85"/>
+          </linearGradient>
+          <marker id="arrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+            <path d="M1,1 L10,6 L1,11 z" fill="#1E3A8A"/>
+          </marker>
+          <marker id="arrowRed" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+            <path d="M1,1 L10,6 L1,11 z" fill="#B91C1C"/>
+          </marker>
+          <pattern id="hash" patternUnits="userSpaceOnUse" width="6" height="6" patternTransform="rotate(45)">
+            <line x1="0" y1="0" x2="0" y2="6" stroke="#0A0E1A" stroke-width="0.5" opacity="0.18"/>
+          </pattern>
+        </defs>
+
+        <!-- Background -->
+        <rect width="1100" height="480" fill="url(#seaGrad)"/>
+
+        <!-- Latitude lines -->
+        <g stroke="#0A0E1A" stroke-opacity="0.12" stroke-width="0.5" stroke-dasharray="2 4">
+          <line x1="0" y1="100" x2="1100" y2="100"/>
+          <line x1="0" y1="180" x2="1100" y2="180"/>
+          <line x1="0" y1="260" x2="1100" y2="260"/>
+          <line x1="0" y1="340" x2="1100" y2="340"/>
+          <line x1="0" y1="420" x2="1100" y2="420"/>
+        </g>
+        <g font-family="JetBrains Mono, monospace" font-size="9" fill="#6B7280" letter-spacing="0.1em">
+          <text x="14" y="104">40°N</text>
+          <text x="14" y="184">35°N</text>
+          <text x="14" y="264">25°N</text>
+          <text x="14" y="344">20°N</text>
+          <text x="14" y="424">10°N</text>
+        </g>
+
+        <!-- Pacific High (oval pressure) -->
+        <ellipse cx="900" cy="200" rx="200" ry="80" fill="#FCD34D" fill-opacity="0.18" stroke="#B45309" stroke-width="1" stroke-dasharray="4 3"/>
+        <text x="900" y="180" font-family="Noto Serif JP, serif" font-size="13" font-weight="700" fill="#B45309" text-anchor="middle">太平洋高気圧</text>
+        <text x="900" y="200" font-family="Libre Bodoni, serif" font-style="italic" font-size="14" fill="#B45309" text-anchor="middle">North Pacific High</text>
+        <text x="900" y="222" font-family="JetBrains Mono, monospace" font-size="10" fill="#B45309" text-anchor="middle">H</text>
+
+        <!-- Japan archipelago (very stylized) -->
+        <g fill="#1F2937" fill-opacity="0.85">
+          <path d="M730,170 q15,-10 30,-5 q12,4 18,15 q4,10 -2,18 q-12,15 -32,8 q-12,-4 -18,-16 q-4,-12 4,-20 z"/>
+          <path d="M700,210 q10,-6 22,2 q12,8 22,22 q15,18 8,32 q-8,14 -28,6 q-22,-10 -28,-30 q-3,-18 4,-32 z"/>
+          <path d="M650,260 q15,-4 30,8 q22,16 36,40 q14,22 0,30 q-18,8 -40,-12 q-22,-20 -32,-46 q-4,-14 6,-20 z"/>
+        </g>
+        <text x="770" y="265" font-family="Noto Serif JP, serif" font-size="14" font-weight="700" fill="#0A0E1A">日本</text>
+
+        <!-- Westward typhoon track -->
+        <path id="track" d="M520,330 C 460,332 400,330 340,328 C 280,326 230,322 180,316"
+              fill="none" stroke="#0A0E1A" stroke-opacity="0.3" stroke-width="1.5" stroke-dasharray="6 4"/>
+
+        <!-- Typhoon eye spiral (current position) -->
+        <g transform="translate(280,322)">
+          <circle r="44" fill="#1E3A8A" fill-opacity="0.08"/>
+          <circle r="32" fill="#1E3A8A" fill-opacity="0.12"/>
+          <g fill="none" stroke="#1E3A8A" stroke-width="1.4">
+            <path d="M0,0 C -10,-18 -28,-22 -34,-8 C -36,4 -28,12 -16,10"/>
+            <path d="M0,0 C 10,18 28,22 34,8 C 36,-4 28,-12 16,-10"/>
+            <path d="M0,0 C -8,-12 -22,-15 -26,-4 C -28,6 -20,12 -10,10" stroke-width="1"/>
+            <path d="M0,0 C 8,12 22,15 26,4 C 28,-6 20,-12 10,-10" stroke-width="1"/>
+          </g>
+          <circle r="3" fill="#0A0E1A"/>
+        </g>
+        <text x="280" y="392" font-family="Noto Sans JP, sans-serif" font-size="11" font-weight="600" fill="#1E3A8A" text-anchor="middle">西進台風 (西へ進行中)</text>
+        <text x="280" y="406" font-family="JetBrains Mono, monospace" font-size="9" fill="#6B7280" text-anchor="middle">Westward TC ・ South China Sea</text>
+
+        <!-- Ghost typhoons along track -->
+        <g opacity="0.35">
+          <circle cx="400" cy="328" r="14" fill="none" stroke="#1E3A8A" stroke-width="1"/>
+          <circle cx="400" cy="328" r="2" fill="#0A0E1A"/>
+          <circle cx="480" cy="330" r="11" fill="none" stroke="#1E3A8A" stroke-width="1"/>
+          <circle cx="480" cy="330" r="2" fill="#0A0E1A"/>
+        </g>
+
+        <!-- Westward arrow -->
+        <line x1="160" y1="312" x2="120" y2="310" stroke="#0A0E1A" stroke-width="1.2" marker-end="url(#arrow)" stroke-opacity="0.5"/>
+        <text x="100" y="296" font-family="Libre Bodoni, serif" font-size="11" font-style="italic" fill="#0A0E1A" opacity="0.6">westward</text>
+
+        <!-- Vapor conveyor -->
+        <path d="M310,300 C 400,250 500,200 600,180 C 680,165 730,180 760,210"
+              fill="none" stroke="url(#vaporFlow)" stroke-width="22" stroke-linecap="round" opacity="0.55"/>
+        <path d="M310,300 C 400,250 500,200 600,180 C 680,165 730,180 760,210"
+              fill="none" stroke="#1E3A8A" stroke-width="1.6" marker-end="url(#arrow)" stroke-dasharray="4 4"/>
+        <text x="500" y="160" font-family="Noto Serif JP, serif" font-size="13" font-weight="700" fill="#1E3A8A">水蒸気の流れ</text>
+        <text x="500" y="178" font-family="Libre Bodoni, serif" font-style="italic" font-size="12" fill="#1E3A8A">Moisture transport ─ IVT ≥ 140 kg/m·s</text>
+
+        <!-- Heavy rain landing on Japan -->
+        <g stroke="#B91C1C" stroke-width="1.5" opacity="0.85">
+          <line x1="690" y1="244" x2="685" y2="260" marker-end="url(#arrowRed)"/>
+          <line x1="710" y1="252" x2="706" y2="270" marker-end="url(#arrowRed)"/>
+          <line x1="730" y1="260" x2="726" y2="278" marker-end="url(#arrowRed)"/>
+        </g>
+        <text x="780" y="318" font-family="Noto Serif JP, serif" font-weight="700" font-size="13" fill="#991B1B">強い降水</text>
+        <text x="780" y="334" font-family="Libre Bodoni, serif" font-style="italic" font-size="11" fill="#991B1B">Heavy precipitation</text>
+
+        <!-- Extraction window 115E - 120E -->
+        <rect x="240" y="290" width="80" height="100" fill="url(#hash)" stroke="#0A0E1A" stroke-width="0.8" stroke-dasharray="3 3" opacity="0.6"/>
+        <text x="280" y="412" font-family="JetBrains Mono, monospace" font-size="9" fill="#6B7280" text-anchor="middle">115° ─ 120°E ・ 10° ─ 30°N</text>
+        <text x="280" y="426" font-family="Noto Sans JP, sans-serif" font-size="9" fill="#6B7280" text-anchor="middle">抽出窓</text>
+
+        <!-- Title bar -->
+        <text x="40" y="44" font-family="Libre Bodoni, serif" font-style="italic" font-size="22" fill="#0A0E1A" font-weight="600">A Distant Typhoon, A Local Rain</text>
+        <text x="40" y="64" font-family="Noto Sans JP, sans-serif" font-size="12" fill="#4B5563" font-weight="500">遠くの台風 → 太平洋高気圧の張り出し → 水蒸気輸送 → 日本の降水</text>
+      </svg>
+      <div class="caption">
+        <b>FIG.01</b>
+        <span>論文 第1〜2図に基づく模式図。台風から発した水蒸気が、太平洋高気圧の縁を回り込みながら日本列島へ達する経路を示す。実際の論文では、2011年7月28日(新潟・福島豪雨)が代表例として提示されている。</span>
+      </div>
+    </div>
+
+    <div class="callout">
+      <div class="tag">なぜ、いま注目すべきなのか</div>
+      <p>転向して直接日本にやってくる台風は、当然ながら警戒される。だが「日本に来ない、だから注目されない」西進台風は、実は静かに梅雨前線を <strong>外から湿らせていた</strong>。著者らは、この遠隔影響を月別の統計気候学として整理した最初の研究のひとつである。</p>
+    </div>
+  </div>
+</section>
+
+<!-- ==========================================================
+     CHAPTER III  /  THE COUNT
+=========================================================== -->
+<section class="chapter">
+  <div class="frame">
+    <div class="chap-head">
+      <span class="chap-num">— Chapter III  ・  By the Numbers</span>
+      <h2 class="chap-title">39年間で <em>何回</em> 起きたのか</h2>
+      <p class="chap-lede">論文 第1表を、雑誌のスタッツページのように読み直す。「7月」と「8月」の数字の違いに注目。</p>
+    </div>
+
+    <table class="stat-table">
+      <thead>
+        <tr>
+          <th>項目</th>
+          <th>6月</th>
+          <th>7月</th>
+          <th>8月</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>RSMC Tokyo に記録された全台風数</td>
+          <td>67</td>
+          <td>133</td>
+          <td>206</td>
+        </tr>
+        <tr>
+          <td>うち西進台風数</td>
+          <td>14</td>
+          <td>44</td>
+          <td>26</td>
+        </tr>
+        <tr>
+          <td>水蒸気輸送日が存在する西進台風数</td>
+          <td>11</td>
+          <td>37</td>
+          <td>18</td>
+        </tr>
+        <tr class="highlight">
+          <td>全台風に対する割合 (c / a)</td>
+          <td>16.4 %</td>
+          <td>27.8 %</td>
+          <td>8.7 %</td>
+        </tr>
+        <tr>
+          <td>西進日数</td>
+          <td>51</td>
+          <td>132</td>
+          <td>101</td>
+        </tr>
+        <tr>
+          <td>うち水蒸気輸送日</td>
+          <td>31</td>
+          <td>91</td>
+          <td>45</td>
+        </tr>
+        <tr class="highlight">
+          <td>西進日に占める水蒸気輸送日の割合 (f / e)</td>
+          <td>60.8 %</td>
+          <td>68.9 %</td>
+          <td>44.6 %</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p class="body">読みどころは、最下行の <strong>7月の 68.9% と、8月の 44.6% の落差</strong> である。台風の発生数(全体)は8月の方がはるかに多いのに、「日本へ水蒸気を運んだ日」の割合は7月の方がずっと高い。台風の数ではなく、太平洋高気圧の張り出し方が決定的に効いている、という論文の核心がこの数字に凝縮されている。</p>
+  </div>
+</section>
+
+<!-- ==========================================================
+     CHAPTER IV  /  MONTH BY MONTH
+=========================================================== -->
+<section class="chapter">
+  <div class="frame">
+    <div class="chap-head">
+      <span class="chap-num">— Chapter IV  ・  Three Summers</span>
+      <h2 class="chap-title">月ごとに、<em>雨の降る場所</em> は動く</h2>
+      <p class="chap-lede">梅雨前線の北上、太平洋高気圧の北西への張り出し、そして降水域の北進。3つのリズムが噛み合って、夏の日本の降水分布が月単位でスライドしていく。</p>
+    </div>
+
+    <div class="month-grid">
+      <article class="month-card">
+        <span class="pin">June</span>
+        <div class="badge">06<sup>月</sup></div>
+        <div class="month-jp">梅雨入り、太平洋高気圧は南</div>
+        <div class="focus">FOCUS — 西日本〜中部地方</div>
+        <p>水蒸気は西日本上空（30〜36°N）に流れ込み、九州北部・中国地方・中部山岳の西側で平均降水量偏差が +20mm に達する地域も。強い降水に占める西進台風日の割合は、西日本日本海側で 5〜9%。</p>
+        <div class="stat-row">
+          <div class="stat"><div class="v">31<sub>日</sub></div><div class="k">水蒸気輸送日 / 39年</div></div>
+          <div class="stat"><div class="v">+20<sub>mm</sub></div><div class="k">最大降水偏差 (九州北部)</div></div>
+        </div>
+      </article>
+
+      <article class="month-card featured">
+        <span class="pin">July ─ KEY MONTH</span>
+        <div class="badge">07<sup>月</sup></div>
+        <div class="month-jp">高気圧は北西へ張り出す</div>
+        <div class="focus">FOCUS — 北陸・東北・北海道日本海側</div>
+        <p>太平洋高気圧の西縁が北上し、水蒸気輸送のターゲットは北日本日本海側へシフト。新潟・山形・秋田の強い降水のうち、西進台風日が占める割合は最大で <b>約20%</b>。総降水量に対する寄与も日本海側で 10〜15% にのぼる。</p>
+        <div class="stat-row">
+          <div class="stat"><div class="v">91<sub>日</sub></div><div class="k">水蒸気輸送日 / 39年</div></div>
+          <div class="stat"><div class="v">~20<sub>%</sub></div><div class="k">新潟・山形の強雨に占める割合</div></div>
+        </div>
+      </article>
+
+      <article class="month-card">
+        <span class="pin">August</span>
+        <div class="badge">08<sup>月</sup></div>
+        <div class="month-jp">前線は消え、高気圧は最も北へ</div>
+        <div class="focus">FOCUS — 北陸・秋田北部</div>
+        <p>梅雨明け後で総降水量自体が減るため、水蒸気輸送日の本数(45日)は7月の半分。それでも日本海側では総降水量の 6〜13% を担い、強い降水の 7〜11% に寄与する。北陸・秋田北部はむしろ7月より降水量が多い。</p>
+        <div class="stat-row">
+          <div class="stat"><div class="v">45<sub>日</sub></div><div class="k">水蒸気輸送日 / 39年</div></div>
+          <div class="stat"><div class="v">6–13<sub>%</sub></div><div class="k">日本海側 総降水量への寄与</div></div>
+        </div>
+      </article>
+    </div>
+
+    <p class="body" style="margin-top:36px;">3枚のカードを並べると、夏の日本に降る「外から来た雨」の中心線が、月をまたぐごとに <strong>南西から北東へ</strong> ゆっくりとずれていくのが見える。これは太平洋高気圧の北西張り出しが季節進行とともに北上することの裏返しであり、論文 第3図・第4図・第5図がそれぞれ異なる切り口で描き出した分布の、要点だけを抽出したものである。</p>
+  </div>
+</section>
+
+<!-- ==========================================================
+     PULL QUOTE
+=========================================================== -->
+<section class="chapter tight" style="border-bottom:none; padding-top:32px; padding-bottom:32px;">
+  <div class="frame">
+    <div class="pull">
+      <q>新潟県と山形県の一部で観測される強い降水の<br>およそ <strong>20%</strong> は、南シナ海を西進する台風由来である</q>
+      <cite>— 論文 第5節 まとめより</cite>
+    </div>
+  </div>
+</section>
+
+<!-- ==========================================================
+     CHAPTER V  /  MECHANISM
+=========================================================== -->
+<section class="chapter">
+  <div class="frame">
+    <div class="chap-head">
+      <span class="chap-num">— Chapter V  ・  Mechanism</span>
+      <h2 class="chap-title">なぜ離れた台風が、<br>日本に <em>雨</em> をもたらすのか</h2>
+      <p class="chap-lede">著者らはメカニズムを2つの過程に分解する。どちらも単独では強い降水を生まない。両者が <strong>同時に起きる</strong> ことが、本論文の発見の中心である。</p>
+    </div>
+
+    <div class="mechanism">
+      <div>
+        <h3>A 台風が「ポンプ」になる</h3>
+        <p style="font-family:var(--jp-serif); font-size:15px; line-height:1.85; color:var(--ink-700); margin:0;">台風の東側では低気圧性の循環により、強い北西向きの水蒸気フラックスが形成される。これは台風そのものの渦というより、周辺の気圧勾配が作り出す広域の流れである。</p>
+      </div>
+      <div>
+        <ol class="mech-list">
+          <li><b>太平洋高気圧の北西張り出し。</b>南シナ海に台風がある「だけ」で、日本列島の南海上では太平洋高気圧の西縁が北側に張り出す傾向が、合成解析(t検定95%有意)で確認された。これにより日本へ向かう等圧線が形成される。</li>
+          <li><b>等圧線に沿った水蒸気の橋。</b>台風と高気圧の間に北西向きの水蒸気輸送経路が安定的に開通する。フィリピン東方〜中国東部〜東シナ海〜日本海へと、水蒸気の「コンベアベルト」が伸びる。</li>
+          <li><b>梅雨前線・停滞前線への合流。</b>北上した水蒸気は、日本上空で梅雨前線に流れ込み、停滞前線を強める。豪雨の引き金は前線そのものだが、燃料を供給しているのは1,500km南の台風だった。</li>
+        </ol>
+      </div>
+    </div>
+
+    <p class="body" style="margin-top:36px;">先行研究 (Hirata &amp; Kawamura 2014; Yoshida et al. 2023; Kodama &amp; Satoh 2022 など) は、特定の月や事例について同様のメカニズムを示してきた。本論文の貢献は、これを <strong>6・7・8月の3か月分まとめて、39年の統計として整理した</strong> 点にある。月ごとに高気圧の張り出し位置と水蒸気収束域の対応関係を提示したことで、季節進行の中で「いつ・どこに」リスクが現れるかが地図のうえで読めるようになった。</p>
+  </div>
+</section>
+
+<!-- ==========================================================
+     CHAPTER VI  /  SO WHAT
+=========================================================== -->
+<section class="chapter">
+  <div class="frame">
+    <div class="chap-head">
+      <span class="chap-num">— Chapter VI  ・  So What?</span>
+      <h2 class="chap-title">この発見は、<em>誰の役</em> に立つのか</h2>
+    </div>
+
+    <div style="display:grid; grid-template-columns: repeat(3, 1fr); gap: 0; border:1px solid var(--rule);">
+      <div style="padding:30px 26px; border-right: 1px solid var(--rule);">
+        <div style="font-family:var(--mono); font-size:10px; letter-spacing:0.18em; color:var(--crimson-2); text-transform:uppercase; font-weight:700;">For ─ 防災担当者</div>
+        <h4 style="font-family:var(--jp-serif); font-weight:800; font-size:18px; margin:10px 0 12px; line-height:1.4;">月別 × 地域別の<br>リスク地図に直結</h4>
+        <p style="font-family:var(--jp-serif); font-size:13.5px; line-height:1.85; color:var(--ink-700); margin:0;">「南シナ海に台風がいる7月、新潟・山形は20%の確率で強雨」という形で、季節と地域を組み合わせた防災情報発信の基盤になる。直接来ない台風でも警戒対象になる、というメッセージは市民教育にも有用。</p>
+      </div>
+
+      <div style="padding:30px 26px; border-right:1px solid var(--rule);">
+        <div style="font-family:var(--mono); font-size:10px; letter-spacing:0.18em; color:var(--crimson-2); text-transform:uppercase; font-weight:700;">For ─ 研究者</div>
+        <h4 style="font-family:var(--jp-serif); font-weight:800; font-size:18px; margin:10px 0 12px; line-height:1.4;">月別統計の<br>参照値として</h4>
+        <p style="font-family:var(--jp-serif); font-size:13.5px; line-height:1.85; color:var(--ink-700); margin:0;">大気の川研究、PJパターン研究、Predecessor Rain Event 研究といった水蒸気輸送系の論文すべてに対し、「南シナ海西進台風時の気候値」というベンチマークを提供する。今後の数値実験(bogus typhoon法)の出発点。</p>
+      </div>
+
+      <div style="padding:30px 26px;">
+        <div style="font-family:var(--mono); font-size:10px; letter-spacing:0.18em; color:var(--crimson-2); text-transform:uppercase; font-weight:700;">For ─ 一般読者</div>
+        <h4 style="font-family:var(--jp-serif); font-weight:800; font-size:18px; margin:10px 0 12px; line-height:1.4;">「天気は<br>つながっている」</h4>
+        <p style="font-family:var(--jp-serif); font-size:13.5px; line-height:1.85; color:var(--ink-700); margin:0;">テレビの台風中継で「日本への影響はありません」と言われた台風が、実は新潟の豪雨をもたらしている可能性がある ─ そんな空間スケールの大きさを、肌感覚として持ち帰れる。気象は地球規模のシステムであることの好例。</p>
+      </div>
+    </div>
+
+    <div class="callout" style="margin-top:36px;">
+      <div class="tag">著者らが認める限界</div>
+      <p>論文は正直に弱点を述べている。<strong>(1)</strong> 解析期間が2015年で終わっており、近年の重大事例(2020年7月豪雨、2023年秋田豪雨など)は統計に含まれない。<strong>(2)</strong> 台風と太平洋高気圧の張り出しは独立ではないため、台風がどれほど寄与したかを切り分けることは難しい。<strong>(3)</strong> 因果分離には bogus typhoon 数値実験などが必要で、それは今後の課題として残されている。これらを率直に明記している点は、むしろこの論文の誠実さを物語る。</p>
+    </div>
+  </div>
+</section>
+
+<!-- ==========================================================
+     PUBLISHING DETAILS
+=========================================================== -->
+<section class="publish-band">
+  <div class="frame">
+    <div class="pb-cell">
+      <div class="k">Journal</div>
+      <div class="v">天気<br><span style="font-family:var(--serif); font-style:italic; font-size:14px;">Tenki / JMSJ</span></div>
+    </div>
+    <div class="pb-cell">
+      <div class="k">Volume / Issue</div>
+      <div class="v">73(4)<br><span style="font-family:var(--serif); font-style:italic; font-size:14px;">April 2026, pp.3–11</span></div>
+    </div>
+    <div class="pb-cell">
+      <div class="k">Submitted / Accepted</div>
+      <div class="v">2025.06.02 →<br>2025.12.02 (受理)</div>
+    </div>
+    <div class="pb-cell cta">
+      <div class="k">Score</div>
+      <div class="v">★★★★☆<br><span style="font-family: var(--jp-sans); font-size: 13px; color:var(--paper-3);">堅実な統計気候学の良作</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ==========================================================
+     COLOPHON
+=========================================================== -->
+<footer class="colophon">
+  <div class="frame colophon-grid">
+    <div>
+      <h4>Original Citation</h4>
+      <p class="citation">
+        山田 侑奨・山田 将喜・釜江 陽一 (2026)<br>
+        <span class="title">夏季に南シナ海を西進する台風による日本上空への水蒸気輸送と降水</span><br>
+        <span class="journal">天気</span> 73(4), 3–11.<br>
+        <span style="font-family:var(--mono); font-size:12px; color:var(--ink-500);">Yamada, Y., M. Yamada and Y. Kamae, 2026:<br>Water Vapor Transport and Precipitation over Japan by Westward-moving Typhoons over the South China Sea in Summer.</span>
+      </p>
+      <p class="citation" style="margin-top:18px; font-size:13px; color: var(--ink-500);">
+        Data: JRA-55 (1.25°, 6h) / APHRO_JP V1207 (0.05°, 1977–2015) / RSMC Tokyo Best Track Data
+      </p>
+    </div>
+    <div>
+      <h4>About This Review</h4>
+      <p class="imprint">本レビューは、論文の内容を一般向けに再構成したものです。図版は論文 第1〜7図および第1表に基づく模式的再描画であり、原論文の図そのものではありません。引用や正確な数値は必ず原論文をご参照ください。</p>
+      <p class="imprint">本誌は単一HTMLファイルとして編集されており、印刷・PDF化・メール添付のいずれにも対応します。配色は CCJK 印刷物を意識した暖色オフホワイトを基調に、太平洋高気圧を表す琥珀、水蒸気を表す紺青を差し色として用いています。</p>
+
+      <div class="signoff">
+        侑奨くん、論文掲載おめでとう。<br>
+        <small>— Tenki Review 編集部 ─ 2026 SPRING</small>
+      </div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
